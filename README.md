@@ -1,5 +1,5 @@
 
-# GPX-art-2026
+# GPS-art-2026
 
 This repository contains GPS art route data for New Year 2026,
 created by tracing existing roads only.
